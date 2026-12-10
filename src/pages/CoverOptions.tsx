@@ -27,6 +27,16 @@ const options: CoverOption[] = [
         children: [
           { id: "car-standard", label: "Standard", price: 15 },
           { id: "car-upgrade", label: "Upgraded", price: 35 },
+          {
+            id: "car-extras",
+            label: "Car Extras",
+            children: [
+              { id: "custom-colour", label: "Custom Colour", price: 10 },
+              { id: "leather-seats", label: "Leather Seatc", price: 100 },
+              { id: "sat-nav", label: "Built in Sat Nav", price: 80 },
+              { id: "alloys", label: "Chrome Alloys", price: 40 },
+            ],
+          },
         ],
       },
       { id: "keys", label: "Key Cover", price: 12 },

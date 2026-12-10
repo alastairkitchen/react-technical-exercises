@@ -83,6 +83,7 @@ export function CoverList({ options }: CoverListProps) {
       for (const child of option.children) {
         if (node) {
           walkChildren(child, node);
+          addControlsToMap(child);
         }
       }
     }
@@ -117,6 +118,8 @@ export function CoverList({ options }: CoverListProps) {
       setValues(Array.from(valueSet));
     }
   };
+
+  console.dir(optionsMap);
 
   return (
     <CoverListUl
